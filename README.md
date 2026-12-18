@@ -3,9 +3,9 @@
 
   <br/><br/>
 
-  <a href="#-flagship-engineering-projects"><img src="https://img.shields.io/badge/Projects-Flagship_Systems-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-  <a href="#-ai-agent-skills--diagnostics"><img src="https://img.shields.io/badge/AI_Skills-Isolated_Registry-6366F1?style=for-the-badge&logo=openai&logoColor=white" alt="AI Skills"/></a>
-  <a href="#-engineering-stack"><img src="https://img.shields.io/badge/Tech_Stack-Full_Stack_%26_RF-1E293B?style=for-the-badge&logo=stackblitz&logoColor=white" alt="Tech Stack"/></a>
+  <a href="#1-flagship-engineering-projects"><img src="https://img.shields.io/badge/Projects-Flagship_Systems-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+  <a href="#2-ai-agent-skills--diagnostics"><img src="https://img.shields.io/badge/AI_Skills-Isolated_Registry-6366F1?style=for-the-badge&logo=openai&logoColor=white" alt="AI Skills"/></a>
+  <a href="#3-engineering-stack"><img src="https://img.shields.io/badge/Tech_Stack-Full_Stack_%26_RF-1E293B?style=for-the-badge&logo=stackblitz&logoColor=white" alt="Tech Stack"/></a>
   <a href="./SECURITY.md"><img src="https://img.shields.io/badge/Security-Hardened_%26_Isolated-10B981?style=for-the-badge&logo=shield&logoColor=white" alt="Security"/></a>
 </div>
 
