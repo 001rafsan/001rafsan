@@ -24,10 +24,12 @@ Software Engineer focused on building **high-velocity web platforms, contactless
 
 ## 1. Flagship Engineering Projects
 
-> *Only curated public product & architecture repositories are showcased here. Commercial & NDA client systems remain strictly private.*
+> *Curated flagship live platforms and open-source architectures. Commercial source repositories and internal admin builds remain strictly private.*
 
-| Project | Domain | Architecture & Highlights | Repository |
+| Project | Domain | Architecture & Highlights | Live / Repository |
 | :--- | :--- | :--- | :--- |
+| **Watch24 BD** | E-Commerce / Full-Stack | Production luxury watch e-commerce storefront (`watch24bd.com`) with dedicated global media CDN pipeline, catalog filtering & order management | [`watch24bd.com`](https://watch24bd.com) · [`CDN`](https://github.com/001rafsan/watch24bd-media) · `Private Source` |
+| **Watch24 BD Admin App** | Android / Mobile Ops | Dedicated Android Admin Panel application (`APK`) built for Watch24 BD — mobile order processing, live inventory management & store operations | `Android APK` · `Private Source` |
 | **Rafsan Pay (NFC BD)** | FinTech / SoftPOS | Zero-hardware phone-to-phone NFC (`P2P` & `B2B`) payment & SoftPOS architecture tailored for Bangladesh MFS & Telco flows | [`001rafsan/rafsanpay-nfc-bd`](https://github.com/001rafsan/rafsanpay-nfc-bd) |
 | **rboard** | Mobile / Cross-Platform | Offline-first Bangla (`Avro` / `Jatiyo` / `Probhat`) & English keyboard for Android & iOS, paired with automated OTA manifests | [`001rafsan/rboard`](https://github.com/001rafsan/rboard) · [`rboard-releases`](https://github.com/001rafsan/rboard-releases) |
 | **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`001rafsan/ismailai`](https://github.com/001rafsan/ismailai) |
