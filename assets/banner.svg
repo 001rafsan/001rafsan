@@ -1,0 +1,66 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 70) rotate(25) scale(460 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 240) rotate(180) scale(440 220)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Left geometric code/NFC emblem -->
+  <g transform="translate(72, 74)">
+    <rect x="0" y="0" width="96" height="96" rx="20" fill="#0F172A" stroke="url(#accent)" stroke-width="2"/>
+    <path d="M30 34L18 48L30 62" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 34L78 48L66 62" stroke="#818CF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M53 28L43 68" stroke="#E2E8F0" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Main Heading & Role -->
+  <text x="200" y="114" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" letter-spacing="1.5">RAFSAN</text>
+  <text x="415" y="114" fill="#38BDF8" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" font-size="26" font-weight="700">@001rafsan</text>
+
+  <text x="200" y="156" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="500">
+    Full-Stack Systems  ·  Mobile &amp; NFC Engineering  ·  AI Agent Tooling
+  </text>
+
+  <rect x="200" y="176" width="520" height="2" rx="1" fill="url(#accent)" opacity="0.65"/>
+
+  <!-- Pill Badges -->
+  <g transform="translate(200, 198)">
+    <rect x="0" y="0" width="142" height="34" rx="17" fill="#0F172A" stroke="#334155"/>
+    <text x="71" y="22" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">TypeScript / Next.js</text>
+
+    <rect x="154" y="0" width="134" height="34" rx="17" fill="#0F172A" stroke="#334155"/>
+    <text x="221" y="22" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Kotlin / Swift</text>
+
+    <rect x="300" y="0" width="148" height="34" rx="17" fill="#0F172A" stroke="#334155"/>
+    <text x="374" y="22" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">ISO-14443 / NFC</text>
+
+    <rect x="460" y="0" width="144" height="34" rx="17" fill="#0F172A" stroke="#334155"/>
+    <text x="532" y="22" text-anchor="middle" fill="#A5B4FC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">AI Agent Skills</text>
+
+    <rect x="616" y="0" width="148" height="34" rx="17" fill="#0F172A" stroke="#10B981" stroke-opacity="0.7"/>
+    <text x="690" y="22" text-anchor="middle" fill="#34D399" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Security-Isolated</text>
+  </g>
+</svg>
