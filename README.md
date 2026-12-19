@@ -24,6 +24,7 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 | **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`001rafsan/ismailai`](https://github.com/001rafsan/ismailai) |
 | **Appiex** | Web Architecture | High-velocity web engineering & interactive digital architecture showcase | [`001rafsan/appiex`](https://github.com/001rafsan/appiex) |
 | **MamunWiFi** | Network / Portal | Full-stack Next.js & TypeScript ISP/network management portal architecture | [`001rafsan/mamunwifi`](https://github.com/001rafsan/mamunwifi) |
+| **RafsanTab 3D** | Chrome Extension / 3D UI | Watch24BD-capsule Chrome MV3 New Tab with 3D parallax, depth clock behind Mount Fuji & Big Sur cutouts, swaying sakura petals, ambient chimes & YouTube audio | [`001rafsan/rafsan-tab`](https://github.com/001rafsan/rafsan-tab) |
 
 #### 📱 Mobile Applications & NFC Systems
 
