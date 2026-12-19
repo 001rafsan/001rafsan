@@ -1,11 +1,9 @@
 ### 👋 Hi, I'm Rafsan (`001rafsan`)
 
-[![Email](https://img.shields.io/badge/monacogo001%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:monacogo001@gmail.com)
+[![Email](https://img.shields.io/badge/towfiqul30%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:towfiqul30@gmail.com)
 [![Website](https://img.shields.io/badge/rafsan01.me-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://rafsan01.me)
 [![Instagram](https://img.shields.io/badge/IG-q.01__rafssanz-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/q.01_rafssanz)
 [![Facebook](https://img.shields.io/badge/FB-t.rafsan01-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/t.rafsan01)
-![Views](https://komarev.com/ghpvc/?username=001rafsan&label=views&color=0e75b6&style=flat-square)
-![GitHub Followers](https://img.shields.io/github/followers/001rafsan?color=0ea5e9&style=flat-square)
 [![Security](https://img.shields.io/badge/Security-Isolated_%26_Hardened-10B981?style=flat-square&logo=shield&logoColor=white)](./SECURITY.md)
 
 Started coding young, building across web architectures, mobile systems, contactless NFC protocols, and AI agent tooling. From TypeScript and Next.js storefronts to Kotlin/Swift keyboards, SoftPOS NFC systems, and Python diagnostic skills — tools vary, shipping clean systems stays constant.
@@ -14,29 +12,46 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 
 ---
 
-### 🚧 Building
+### 🚧 1. Flagship Engineering Projects
 
-- **[Watch24 BD](https://watch24bd.com)** ![Private Source](https://img.shields.io/badge/Private_Source-1E293B?style=flat-square&logo=github&logoColor=white) — Production luxury watch e-commerce platform (`watch24bd.com`) with dedicated global media CDN ([watch24bd-media](https://github.com/001rafsan/watch24bd-media)), catalog filtering & order workflow
-- **Watch24 BD Admin App** ![Android APK](https://img.shields.io/badge/Android_APK-3DDC84?style=flat-square&logo=android&logoColor=black) ![Private Source](https://img.shields.io/badge/Private_Source-1E293B?style=flat-square&logo=github&logoColor=white) — Dedicated Android Admin Panel APK for Watch24 BD: real-time order processing, live inventory control & mobile store operations
-- **[Rafsan Pay (NFC BD)](https://github.com/001rafsan/rafsanpay-nfc-bd)** <a href="https://github.com/001rafsan/rafsanpay-nfc-bd"><img src="https://img.shields.io/github/stars/001rafsan/rafsanpay-nfc-bd?style=social" alt="GitHub stars" height="16"></a> — Zero-hardware phone-to-phone NFC (`P2P` & `B2B`) payment & SoftPOS architecture for Bangladesh MFS & Telcos
-- **[rboard](https://github.com/001rafsan/rboard)** <a href="https://github.com/001rafsan/rboard"><img src="https://img.shields.io/github/stars/001rafsan/rboard?style=social" alt="GitHub stars" height="16"></a> — Offline-first Purple Bangla (`Avro` / `Jatiyo` / `Probhat`) & English keyboard for Android & iOS, with automated OTA updates ([rboard-releases](https://github.com/001rafsan/rboard-releases))
-- **[Ismail AI](https://github.com/001rafsan/ismailai)** <a href="https://github.com/001rafsan/ismailai"><img src="https://img.shields.io/github/stars/001rafsan/ismailai?style=social" alt="GitHub stars" height="16"></a> — Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`)
-- **[Appiex](https://github.com/001rafsan/appiex)** <a href="https://github.com/001rafsan/appiex"><img src="https://img.shields.io/github/stars/001rafsan/appiex?style=social" alt="GitHub stars" height="16"></a> — High-velocity web architectures & interactive digital studio
-- **[MamunWiFi](https://github.com/001rafsan/mamunwifi)** <a href="https://github.com/001rafsan/mamunwifi"><img src="https://img.shields.io/github/stars/001rafsan/mamunwifi?style=social" alt="GitHub stars" height="16"></a> — Full-stack Next.js & TypeScript ISP/network management portal
+> *Curated flagship live platforms and open-source architectures. Commercial source repositories and internal admin builds remain strictly private.*
+
+#### 🌐 Web Platforms & Systems
+
+| Project | Domain | Architecture & Highlights | Live / Repository |
+| :--- | :--- | :--- | :--- |
+| **Watch24 BD** | E-Commerce / Full-Stack | Production luxury watch e-commerce storefront (`watch24bd.com`) with dedicated global media CDN pipeline, catalog filtering & order management | [`watch24bd.com`](https://watch24bd.com) · [`CDN`](https://github.com/001rafsan/watch24bd-media) · `Private Source` |
+| **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`001rafsan/ismailai`](https://github.com/001rafsan/ismailai) |
+| **Appiex** | Web Architecture | High-velocity web engineering & interactive digital architecture showcase | [`001rafsan/appiex`](https://github.com/001rafsan/appiex) |
+| **MamunWiFi** | Network / Portal | Full-stack Next.js & TypeScript ISP/network management portal architecture | [`001rafsan/mamunwifi`](https://github.com/001rafsan/mamunwifi) |
+
+#### 📱 Mobile Applications & NFC Systems
+
+| Project | Domain | Architecture & Highlights | Live / Repository |
+| :--- | :--- | :--- | :--- |
+| **Watch24 BD Admin App** | Android / Mobile Ops | Dedicated Android Admin Panel application (`APK`) built for Watch24 BD — mobile order processing, live inventory management & store operations | `Android APK` · `Private Source` |
+| **Rafsan Pay (NFC BD)** | FinTech / SoftPOS | Zero-hardware phone-to-phone NFC (`P2P` & `B2B`) payment & SoftPOS architecture tailored for Bangladesh MFS & Telco flows | [`001rafsan/rafsanpay-nfc-bd`](https://github.com/001rafsan/rafsanpay-nfc-bd) |
+| **rboard** | Mobile / Cross-Platform | Offline-first Purple Bangla (`Avro` / `Jatiyo` / `Probhat`) & English keyboard for Android & iOS, paired with automated OTA manifests | [`001rafsan/rboard`](https://github.com/001rafsan/rboard) · [`rboard-releases`](https://github.com/001rafsan/rboard-releases) |
 
 ---
 
-### 🧠 AI Agent Skills & Security
+### 🧠 2. AI Agent Skills & Diagnostics
 
-> *Agent Skills (`SKILL.md`) are strictly decoupled from application repositories and enforced with automated CI secret-scanning and path-leak prevention.*
+> *AI Agent Skills (`SKILL.md` packages) are isolated in dedicated repositories with automated CI secret-scanning and local-path leak prevention.*
 
-- **[agent-skills](https://github.com/001rafsan/agent-skills)** <a href="https://github.com/001rafsan/agent-skills"><img src="https://img.shields.io/github/stars/001rafsan/agent-skills?style=social" alt="GitHub stars" height="16"></a> — Security-hardened central registry (`SKILL.md` standard) with automated CI secret-scan & local-path leak gates, strictly isolated from application repos
-- **[nfc-card-inspector](https://github.com/001rafsan/nfc-card-inspector)** <a href="https://github.com/001rafsan/nfc-card-inspector"><img src="https://img.shields.io/github/stars/001rafsan/nfc-card-inspector?style=social" alt="GitHub stars" height="16"></a> — Dual-mode NFC/RFID diagnostic skill: RF protocol decoder (`UID / ATQA / SAK / ATS / GET_VERSION / NDEF`) + OpenCV backlit antenna coil enhancer (`npx skills add 001rafsan/nfc-card-inspector`)
-- **Security Isolation ([`SECURITY.md`](./SECURITY.md))** — 3-tier workspace separation (Public Apps · Isolated Agent Skills · Private/NDA Client Systems), automated secret-scanning CI, zero `.env`/key exposure
+| Skill Repository | Domain | Architecture & Highlights | Repository |
+| :--- | :--- | :--- | :--- |
+| **Agent Skills Registry** | Central Skill Hub | Security-hardened index, CI security gates, and standards for standalone AI Agent Skills | [`001rafsan/agent-skills`](https://github.com/001rafsan/agent-skills) |
+| **NFC Card Inspector** | Hardware / RF + Vision | Dual-mode NFC/RFID diagnostics: RF protocol decoder (`UID / ATQA / SAK / ATS / GET_VERSION / NDEF`) + OpenCV backlit antenna coil enhancer | [`001rafsan/nfc-card-inspector`](https://github.com/001rafsan/nfc-card-inspector) |
+
+```bash
+# Install the NFC Card Inspector skill directly into any compatible AI Agent CLI
+npx skills add 001rafsan/nfc-card-inspector
+```
 
 ---
 
-### 🛠 Tech Stack
+### 🛠 3. Engineering Stack
 
 **Languages**
 
@@ -92,6 +107,18 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=flat-square&logo=dependabot&logoColor=white)
+
+---
+
+### 🔒 4. Security & Workspace Separation
+
+| Boundary | Separation Control |
+| :--- | :--- |
+| **App Repos vs. Agent Skills** | Production web/mobile codebases are decoupled from `SKILL.md` toolkits (`agent-skills`, `nfc-card-inspector`). |
+| **Automated CI Security Gates** | Public skill repos enforce GitHub Actions checks rejecting `.env` files, private keys, API tokens, and local OS path leaks. |
+| **Private & Client Isolation** | All client/NDA repositories stay private with zero references, credentials, or internal endpoints exposed publicly. |
+
+> See [`SECURITY.md`](./SECURITY.md) for responsible disclosure and repository hardening standards.
 
 ---
 
