@@ -24,7 +24,7 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 | **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`001rafsan/ismailai`](https://github.com/001rafsan/ismailai) |
 | **Appiex** | Web Architecture | High-velocity web engineering & interactive digital architecture showcase | [`001rafsan/appiex`](https://github.com/001rafsan/appiex) |
 | **MamunWiFi** | Network / Portal | Full-stack Next.js & TypeScript ISP/network management portal architecture | [`001rafsan/mamunwifi`](https://github.com/001rafsan/mamunwifi) |
-| **RafsanTab 3D** | Chrome Extension / 3D UI | 3D spatial Chrome MV3 New Tab with borderless capsules, depth clock behind Alpine Coast & Mount Fuji cutouts, dynamic recent-apps bar, 1-click ON/OFF toggle, ambient chimes & YouTube audio | [`001rafsan/rafsan-tab`](https://github.com/001rafsan/rafsan-tab) · [`Download v2.1.0`](https://github.com/001rafsan/rafsan-tab/raw/main/releases/RafsanTab-3D.zip) |
+| **RafsanTab 3D** | Chrome Extension / 3D UI | 3D spatial Chrome MV3 New Tab with borderless capsules, depth clock behind Alpine Coast & Mount Fuji cutouts, dynamic recent-apps bar, 1-click ON/OFF toggle, right-side spotlight dock & boosted ambient chimes | [`001rafsan/rafsan-tab`](https://github.com/001rafsan/rafsan-tab) · [`Download v2.2.0`](https://github.com/001rafsan/rafsan-tab/raw/main/releases/RafsanTab-3D.zip) |
 
 #### 📱 Mobile Applications & NFC Systems
 
