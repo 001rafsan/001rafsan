@@ -1,0 +1,38 @@
+name: Daily Live Profile Sync
+
+on:
+  schedule:
+    - cron: '0 18 * * *' # Daily at 00:00 Asia/Dhaka (UTC+6)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch live public GitHub stats & update README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/sync_profile_stats.py
+
+      - name: Commit & push updated snapshot
+        run: |
+          git config user.name "001rafsan"
+          git config user.email "towfiqul30@gmail.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(stats): sync live GitHub engineering snapshot"
+            git push
+          else
+            echo "No changes to commit."
+          fi

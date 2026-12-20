@@ -127,3 +127,12 @@ npx skills add 001rafsan/nfc-card-inspector
 
 - Building at **[Rafsan's Lab](https://github.com/rafsans-lab)** (`@rafsans-lab`) & **[Appiex](https://github.com/001rafsan/appiex)**
 - Exploring contactless NFC/SoftPOS protocols, 3D web engineering & hardened AI agent tooling
+---
+
+### 📊 Live Engineering Snapshot
+
+<!-- LIVE_STATS:START -->
+| Public Repositories | Total Stars | Latest `rboard` | Most Recent Active Repo | Last Synced (Dhaka) |
+| :---: | :---: | :---: | :---: | :---: |
+| **14** | **0** | **`v1.3.0`** | [`rafsan-tab`](https://github.com/001rafsan/rafsan-tab) | `2026-12-20 22:24 BST` |
+<!-- LIVE_STATS:END -->
