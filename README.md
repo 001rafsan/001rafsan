@@ -24,7 +24,7 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 | **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`001rafsan/ismailai`](https://github.com/001rafsan/ismailai) |
 | **Appiex** | Web Architecture | High-velocity web engineering & interactive digital architecture showcase | [`001rafsan/appiex`](https://github.com/001rafsan/appiex) |
 | **MamunWiFi** | Network / Portal | Full-stack Next.js & TypeScript ISP/network management portal architecture | [`001rafsan/mamunwifi`](https://github.com/001rafsan/mamunwifi) |
-| **RafsanTab 3D** | Chrome Extension / 3D UI | Watch24BD-capsule Chrome MV3 New Tab with 3D parallax, depth clock behind Mount Fuji & Big Sur cutouts, swaying sakura petals, ambient chimes & YouTube audio | [`001rafsan/rafsan-tab`](https://github.com/001rafsan/rafsan-tab) |
+| **RafsanTab 3D** | Chrome Extension / 3D UI | 3D spatial Chrome MV3 New Tab with borderless capsules, depth clock behind Alpine Coast & Mount Fuji cutouts, dynamic recent-apps bar, 1-click ON/OFF toggle, ambient chimes & YouTube audio | [`001rafsan/rafsan-tab`](https://github.com/001rafsan/rafsan-tab) · [`Download v2.1.0`](https://github.com/001rafsan/rafsan-tab/raw/main/releases/RafsanTab-3D.zip) |
 
 #### 📱 Mobile Applications & NFC Systems
 
@@ -32,7 +32,7 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 | :--- | :--- | :--- | :--- |
 | **Watch24 BD Admin App** | Android / Mobile Ops | Dedicated Android Admin Panel application (`APK`) built for Watch24 BD — mobile order processing, live inventory management & store operations | `Android APK` · `Private Source` |
 | **Rafsan Pay (NFC BD)** | FinTech / SoftPOS | Zero-hardware phone-to-phone NFC (`P2P` & `B2B`) payment & SoftPOS architecture tailored for Bangladesh MFS & Telco flows | [`001rafsan/rafsanpay-nfc-bd`](https://github.com/001rafsan/rafsanpay-nfc-bd) |
-| **rboard** | Mobile / Cross-Platform | Offline-first Purple Bangla (`Avro` / `Jatiyo` / `Probhat`) & English keyboard for Android & iOS, paired with automated OTA manifests | [`001rafsan/rboard`](https://github.com/001rafsan/rboard) · [`rboard-releases`](https://github.com/001rafsan/rboard-releases) |
+| **rboard** | Mobile / Cross-Platform | Offline-first Purple Bangla (`Avro` / `Jatiyo` / `Probhat`) & English keyboard for Android & iOS, paired with automated OTA manifests | [`001rafsan/rboard`](https://github.com/001rafsan/rboard) · [`Download v1.3.0`](https://github.com/001rafsan/rboard-releases/releases/download/v1.3.0/rboard-v1.3.0.apk) |
 
 ---
 
