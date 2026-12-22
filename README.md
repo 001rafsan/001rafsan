@@ -135,5 +135,5 @@ npx skills add 001rafsan/nfc-card-inspector
 <!-- LIVE_STATS:START -->
 | Public Repositories | Total Stars | Latest `rboard` | Most Recent Active Repo | Last Synced (Dhaka) |
 | :---: | :---: | :---: | :---: | :---: |
-| **14** | **0** | **`v1.3.0`** | [`rafsan-tab`](https://github.com/001rafsan/rafsan-tab) | `2026-12-22 06:00 BST` |
+| **28** | **0** | **`v1.3.0`** | [`runo-halum`](https://github.com/001rafsan/runo-halum) | `2026-12-23 04:44 BST` |
 <!-- LIVE_STATS:END -->
