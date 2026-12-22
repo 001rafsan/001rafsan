@@ -1,0 +1,95 @@
+{
+  "username": "001rafsan",
+  "shortName": "RAFSAN",
+  "role": "Full-stack & NFC/SoftPOS engineer building 3D web & mobile systems",
+  "location": "Dhaka, Bangladesh",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Building RafsanTab 3D and RUNO No Mercy card game",
+      "date": "today"
+    },
+    {
+      "message": "Hardening AI agent skills and NFC diagnostic tooling",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped rboard v1.3.0 Bangla keyboard and PenFight 3D",
+      "date": "last month"
+    },
+    {
+      "message": "Started shipping web, mobile and NFC systems on GitHub",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Swift", "icon": "swift" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Svelte", "icon": "svelte" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "runo-no-mercy",
+      "url": "https://github.com/001rafsan/runo-no-mercy",
+      "description": "3D card game with Three.js, Firebase Auth, Cloud Firestore and Wild +4 Challenge.",
+      "language": "JavaScript",
+      "tags": ["three.js", "firebase", "3d-game"]
+    },
+    {
+      "name": "rafsan-tab",
+      "url": "https://github.com/001rafsan/rafsan-tab",
+      "description": "3D depth-effect Chrome MV3 new tab extension with ambient sound and AI launcher.",
+      "language": "JavaScript",
+      "tags": ["chrome-ext", "mv3", "3d-ui"]
+    },
+    {
+      "name": "rboard",
+      "url": "https://github.com/001rafsan/rboard",
+      "description": "Offline-first Purple Bangla (Avro, Jatiyo, Probhat) & English keyboard for Android & iOS.",
+      "language": "Kotlin",
+      "tags": ["android", "ios", "bangla"]
+    },
+    {
+      "name": "nib-knockout",
+      "url": "https://github.com/001rafsan/nib-knockout",
+      "description": "Physics-based 3D pen-flick duel game built with Three.js, Rapier physics and Capacitor.",
+      "language": "JavaScript",
+      "tags": ["rapier", "capacitor", "physics"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://instagram.com/q.01_rafssanz", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/001rafsan", "icon": "github" },
+    { "label": "Website", "url": "https://rafsan01.me", "icon": "globe" },
+    { "label": "Email", "url": "mailto:towfiqul30@gmail.com", "icon": "gmail" }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
