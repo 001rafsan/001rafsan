@@ -33,6 +33,7 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 | **Watch24 BD Admin App** | Android / Mobile Ops | Dedicated Android Admin Panel application (`APK`) built for Watch24 BD — mobile order processing, live inventory management & store operations | `Android APK` · `Private Source` |
 | **Rafsan Pay (NFC BD)** | FinTech / SoftPOS | Zero-hardware phone-to-phone NFC (`P2P` & `B2B`) payment & SoftPOS architecture tailored for Bangladesh MFS & Telco flows | [`001rafsan/rafsanpay-nfc-bd`](https://github.com/001rafsan/rafsanpay-nfc-bd) |
 | **rboard** | Mobile / Cross-Platform | Offline-first Purple Bangla (`Avro` / `Jatiyo` / `Probhat`) & English keyboard for Android & iOS, paired with automated OTA manifests | [`001rafsan/rboard`](https://github.com/001rafsan/rboard) · [`Download v1.3.0`](https://github.com/001rafsan/rboard-releases/releases/download/v1.3.0/rboard-v1.3.0.apk) |
+| **R - PenFight** | Android / 3D Game | Physics-based 3D pen-flick duel game (Three.js + Rapier + Capacitor Android) — solo vs CPU & 2-player offline pass-and-play | [`001rafsan/nib-knockout`](https://github.com/001rafsan/nib-knockout) · [`App Page`](https://001rafsan.github.io/nib-knockout/) · [`Download v1.1.0`](https://github.com/001rafsan/nib-knockout/raw/main/releases/R-PenFight-1.1.0.apk) |
 
 ---
 
