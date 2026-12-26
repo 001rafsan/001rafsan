@@ -12,7 +12,3 @@
 Thumbs.db
 .vscode/
 .idea/
-
-# Node / generated data
-node_modules/
-profile/data/
