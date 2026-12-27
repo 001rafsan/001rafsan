@@ -1,6 +1,7 @@
 ### 👋 Hi, I'm Rafsan (`001rafsan`)
 
 [![Email](https://img.shields.io/badge/towfiqul30%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:towfiqul30@gmail.com)
+[![rafsan01](https://img.shields.io/badge/rafsan01-Portfolio-6D28D9?style=flat-square&logo=githubpages&logoColor=white)](https://001rafsan.github.io/rafsan01/)
 [![Website](https://img.shields.io/badge/rafsan01.me-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://rafsan01.me)
 [![Instagram](https://img.shields.io/badge/IG-q.01__rafssanz-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/q.01_rafssanz)
 [![Facebook](https://img.shields.io/badge/FB-t.rafsan01-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/t.rafsan01)
@@ -20,6 +21,7 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 
 | Project | Domain | Architecture & Highlights | Live / Repository |
 | :--- | :--- | :--- | :--- |
+| **rafsan01** | Portfolio / Build Studio | Official portfolio of Towfiqul Rafsan (`rafsan01`) — Full Stack websites, mobile apps, NFC systems, AI skills & 29+ live RUNO games | [`001rafsan.github.io/rafsan01`](https://001rafsan.github.io/rafsan01/) · [`001rafsan/rafsan01`](https://github.com/001rafsan/rafsan01) |
 | **Watch24 BD** | E-Commerce / Full-Stack | Production luxury watch e-commerce storefront (`watch24bd.com`) with dedicated global media CDN pipeline, catalog filtering & order management | [`watch24bd.com`](https://watch24bd.com) · [`CDN`](https://github.com/001rafsan/watch24bd-media) · `Private Source` |
 | **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`001rafsan/ismailai`](https://github.com/001rafsan/ismailai) |
 | **Appiex** | Web Architecture | High-velocity web engineering & interactive digital architecture showcase | [`001rafsan/appiex`](https://github.com/001rafsan/appiex) |
