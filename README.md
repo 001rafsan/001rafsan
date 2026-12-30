@@ -7,7 +7,7 @@
 [![Facebook](https://img.shields.io/badge/FB-t.rafsan01-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/t.rafsan01)
 [![Security](https://img.shields.io/badge/Security-Isolated_%26_Hardened-10B981?style=flat-square&logo=shield&logoColor=white)](./SECURITY.md)
 
-Started coding young, building across web architectures, mobile systems, contactless NFC protocols, and AI agent tooling. From TypeScript and Next.js storefronts to Kotlin/Swift keyboards, SoftPOS NFC systems, and Python diagnostic skills — tools vary, shipping clean systems stays constant.
+Started coding young, building across web architectures, 3D interactive games, mobile systems, contactless NFC protocols, and AI agent tooling. From TypeScript and Next.js storefronts to Three.js 3D worlds, Kotlin/Swift keyboards, SoftPOS NFC systems, and Python diagnostic skills — tools vary, shipping clean systems stays constant.
 
 I keep public applications, standalone `SKILL.md` agent packages, and private client/NDA systems strictly isolated across separate security tiers ([`SECURITY.md`](./SECURITY.md)). Build, harden, ship.
 
@@ -15,18 +15,72 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 
 ### 🚧 1. Flagship Engineering Projects
 
-> *Curated flagship live platforms and open-source architectures. Commercial source repositories and internal admin builds remain strictly private.*
+> *Curated flagship live platforms, 3D web experiences, and 33 live games. Commercial source repositories and internal admin builds remain strictly private.*
 
-#### 🌐 Web Platforms & Systems
+#### 🌐 Web Platforms & 3D Systems
 
 | Project | Domain | Architecture & Highlights | Live / Repository |
 | :--- | :--- | :--- | :--- |
-| **rafsan01** | Portfolio / Build Studio | Official portfolio of Towfiqul Rafsan (`rafsan01`) — Full Stack websites, mobile apps, NFC systems, AI skills & 29+ live RUNO games | [`001rafsan.github.io/rafsan01`](https://001rafsan.github.io/rafsan01/) · [`001rafsan/rafsan01`](https://github.com/001rafsan/rafsan01) |
+| **rafsan01** | Portfolio / Build Studio | Official portfolio of Towfiqul Rafsan (`rafsan01`) — Full-Stack websites, mobile apps, NFC systems, AI skills & **33 live RUNO & 3D games** | [`Live`](https://001rafsan.github.io/rafsan01/) · [`Repo`](https://github.com/001rafsan/rafsan01) |
+| **Tepantor Travel** | Travel Agency / 3D Web | Travel agency platform featuring an interactive 3D plane & globe, flights, hotels, holidays & visa booking flows | [`Live`](https://001rafsan.github.io/tepantor-travel/) · [`Repo`](https://github.com/001rafsan/tepantor-travel) |
+| **Nongor** | Export-Import / 3D Web | Maritime export & import trade website with real-time 3D ocean, cargo containers & port scenes | [`Live`](https://001rafsan.github.io/nongor/) · [`Repo`](https://github.com/001rafsan/nongor) |
+| **Mohammadiya Pharmacy** | Healthcare / 3D Web | Online pharmacy platform with interactive glass 3D organ visuals, medicine catalog & fast checkout UI | [`Live`](https://001rafsan.github.io/mohammadiya-pharmacy/) · [`Repo`](https://github.com/001rafsan/mohammadiya-pharmacy) |
+| **Mohona Bangladesh** | Travel Guide / Bilingual | Independent bilingual (English & Bangla) destination & travel guide to Bangladesh | [`Live`](https://001rafsan.github.io/mohona-bangladesh/) · [`Repo`](https://github.com/001rafsan/mohona-bangladesh) |
 | **Watch24 BD** | E-Commerce / Full-Stack | Production luxury watch e-commerce storefront (`watch24bd.com`) with dedicated global media CDN pipeline, catalog filtering & order management | [`watch24bd.com`](https://watch24bd.com) · [`CDN`](https://github.com/001rafsan/watch24bd-media) · `Private Source` |
-| **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`001rafsan/ismailai`](https://github.com/001rafsan/ismailai) |
-| **Appiex** | Web Architecture | High-velocity web engineering & interactive digital architecture showcase | [`001rafsan/appiex`](https://github.com/001rafsan/appiex) |
-| **MamunWiFi** | Network / Portal | Full-stack Next.js & TypeScript ISP/network management portal architecture | [`001rafsan/mamunwifi`](https://github.com/001rafsan/mamunwifi) |
-| **RafsanTab 3D** | Chrome Extension / 3D UI | 3D spatial Chrome MV3 New Tab with borderless capsules, depth clock behind Alpine Coast & Mount Fuji cutouts, dynamic recent-apps bar, 1-click ON/OFF toggle, right-side spotlight dock & boosted ambient chimes | [`001rafsan/rafsan-tab`](https://github.com/001rafsan/rafsan-tab) · [`Download v2.2.0`](https://github.com/001rafsan/rafsan-tab/raw/main/releases/RafsanTab-3D.zip) |
+| **Ismail AI** | Multi-Agent / Web | Multi-agent voice command dashboard & admin control panel (`ismailai.vercel.app`) built with TypeScript & Vite | [`Repo`](https://github.com/001rafsan/ismailai) |
+| **Appiex** | Web Architecture | High-velocity web engineering & interactive digital architecture showcase | [`Repo`](https://github.com/001rafsan/appiex) |
+| **MamunWiFi** | Network / Portal | Full-stack Next.js & TypeScript ISP/network management portal architecture | [`Repo`](https://github.com/001rafsan/mamunwifi) |
+| **RafsanTab 3D** | Chrome Extension / 3D UI | 3D spatial Chrome MV3 New Tab with borderless capsules, depth clock behind Alpine Coast & Mount Fuji cutouts, dynamic recent-apps bar, 1-click ON/OFF toggle & ambient chimes | [`Repo`](https://github.com/001rafsan/rafsan-tab) · [`Download v2.2.0`](https://github.com/001rafsan/rafsan-tab/raw/main/releases/RafsanTab-3D.zip) |
+
+#### 🎮 Epic 3D & Interactive Games (`33 Live`)
+
+> *Featured flagship 3D & physics-driven games below — expand **See More Games** to browse all 33 live browser & Android titles.*
+
+| Game | Genre / Tech | Highlights | Play / Repo |
+| :--- | :--- | :--- | :--- |
+| **RUNO Drive** | 3D Driving / Three.js | Real-time 3D alpine road driving simulation right in the browser with smooth vehicle physics & lighting | [`Play Live`](https://001rafsan.github.io/runo-drive/) · [`Repo`](https://github.com/001rafsan/runo-drive) |
+| **RUNO Grand Prix 2.0** | 3D Racing / Three.js | 4 full 3D worlds (Dhaka, Japan, Italy & jungle rally), four distinct cars, ultra graphics & 8K photo mode | [`Play Live`](https://001rafsan.github.io/runo-racing/) · [`Repo`](https://github.com/001rafsan/runo-racing) |
+| **RUNO Downhill** | 3D Bicycle Race | Fast-paced 3D downhill bicycle racing across stairs, tight lanes & broken ramps | [`Play Live`](https://001rafsan.github.io/runo-downhill/) · [`Repo`](https://github.com/001rafsan/runo-downhill) |
+| **R - PenFight 3D** | 3D Physics / Android | Three.js + Rapier physics pen-flick duel game — solo vs CPU, 2-player pass-and-play & signed Android APK | [`Play Live`](https://001rafsan.github.io/nib-knockout/) · [`Repo`](https://github.com/001rafsan/nib-knockout) · [`APK`](https://github.com/001rafsan/nib-knockout/raw/main/releases/R-PenFight-1.1.0.apk) |
+| **RUNO Blockpur** | 3D Voxel Sandbox | Browser-based 3D mine, craft & build sandbox world with interactive terrain | [`Play Live`](https://001rafsan.github.io/runo-block/) · [`Repo`](https://github.com/001rafsan/runo-block) |
+| **RUNO Battle Zone** | 3D Battle Royale | Last-one-standing tactical battle arena with animated combat & loot mechanics | [`Play Live`](https://001rafsan.github.io/runo-battle/) · [`Repo`](https://github.com/001rafsan/runo-battle) |
+| **R-UNO No Mercy 3D** | 3D Multiplayer Cards | Three.js + Firebase Auth/Realtime 3D UNO No Mercy & Classic card arena | [`Play Live`](https://001rafsan.github.io/runo-no-mercy/) · [`Repo`](https://github.com/001rafsan/runo-no-mercy) |
+| **RUNO Arcade** | Unified Game Hub | All-in-one web arcade hub connecting the RUNO game universe | [`Play Live`](https://001rafsan.github.io/runo-arcade/) · [`Repo`](https://github.com/001rafsan/runo-arcade) |
+
+<details>
+<summary><b>🔽 See More Games — Browse All 25 Additional Live RUNO Games (33 Total)</b></summary>
+
+<br>
+
+| Game | Genre | Highlights | Play / Repo |
+| :--- | :--- | :--- | :--- |
+| **RUNO Nilgonj** | Story / City | GTA-inspired story-driven city courier adventure | [`Play`](https://001rafsan.github.io/runo-city/) · [`Repo`](https://github.com/001rafsan/runo-city) |
+| **RUNO Bondour** | Endless Runner | Temple Run-style jungle dash & obstacle race | [`Play`](https://001rafsan.github.io/runo-dash/) · [`Repo`](https://github.com/001rafsan/runo-dash) |
+| **RUNO Chess 3D** | 3D Board / Online | 3D chess with friends & AI opponents | [`Play`](https://001rafsan.github.io/runo-chess/) · [`Repo`](https://github.com/001rafsan/runo-chess) |
+| **RUNO Ludo 3D** | 3D Board / Online | Classic 3D Ludo with online multiplayer rooms | [`Play`](https://001rafsan.github.io/runo-ludo/) · [`Repo`](https://github.com/001rafsan/runo-ludo) |
+| **RUNO Call Bridge 3D** | 3D Cards / Online | 3D Call Bridge card game with friends | [`Play`](https://001rafsan.github.io/runo-cards/) · [`Repo`](https://github.com/001rafsan/runo-cards) |
+| **RUNO Cricket** | Sports | Bowl, bat & chase cricket showdown | [`Play`](https://001rafsan.github.io/runo-cricket/) · [`Repo`](https://github.com/001rafsan/runo-cricket) |
+| **RUNO Football** | Sports / Online | 1v1 or 2v2 tactical football on the RUNO table | [`Play`](https://001rafsan.github.io/runo-football/) · [`Repo`](https://github.com/001rafsan/runo-football) |
+| **RUNO Carrom** | Board / Online | Physics carrom with bots & online rooms | [`Play`](https://001rafsan.github.io/runo-carrom/) · [`Repo`](https://github.com/001rafsan/runo-carrom) |
+| **RUNO Pool** | Sports / Online | Eight-ball pool for 2 players or 2 pairs | [`Play`](https://001rafsan.github.io/runo-pool/) · [`Repo`](https://github.com/001rafsan/runo-pool) |
+| **RUNO Baseball** | Sports | Pitch-vs-swing baseball duel | [`Play`](https://001rafsan.github.io/runo-baseball/) · [`Repo`](https://github.com/001rafsan/runo-baseball) |
+| **RUNO Volleyball** | Sports | Hidden-call tactical volleyball match | [`Play`](https://001rafsan.github.io/runo-volley/) · [`Repo`](https://github.com/001rafsan/runo-volley) |
+| **RUNO Qwicket** | Card Sports | Hidden delivery-vs-shot card cricket | [`Play`](https://001rafsan.github.io/runo-qwicket/) · [`Repo`](https://github.com/001rafsan/runo-qwicket) |
+| **RUNO Cricket Cards** | Card Sports | Colour-or-number cricket card game | [`Play`](https://001rafsan.github.io/runo-unocricket/) · [`Repo`](https://github.com/001rafsan/runo-unocricket) |
+| **RUNO Danob** | Monster RPG | Catch original monsters, beat trainers & win gym badges | [`Play`](https://001rafsan.github.io/runo-danob/) · [`Repo`](https://github.com/001rafsan/runo-danob) |
+| **RUNO Gulti** | Physics / Arcade | Slingshot vs towers of wood, ice & stone | [`Play`](https://001rafsan.github.io/runo-gulti/) · [`Repo`](https://github.com/001rafsan/runo-gulti) |
+| **RUNO Borolok** | Strategy Board | Buy towns, build houses & collect rent | [`Play`](https://001rafsan.github.io/runo-board/) · [`Repo`](https://github.com/001rafsan/runo-board) |
+| **RUNO Uponibesh** | Strategy War | Territory conquest & war for land | [`Play`](https://001rafsan.github.io/runo-uponibesh/) · [`Repo`](https://github.com/001rafsan/runo-uponibesh) |
+| **RUNO Jomidar Bari** | Adventure | Haunted-house gold hunt | [`Play`](https://001rafsan.github.io/runo-jomidar/) · [`Repo`](https://github.com/001rafsan/runo-jomidar) |
+| **RUNO Goyendagiri** | Mystery | Village detective race & clue deduction | [`Play`](https://001rafsan.github.io/runo-goyenda/) · [`Repo`](https://github.com/001rafsan/runo-goyenda) |
+| **RUNO Jinn** | Social Deduction | Guess-the-villager deduction game | [`Play`](https://001rafsan.github.io/runo-jinn/) · [`Repo`](https://github.com/001rafsan/runo-jinn) |
+| **RUNO Chura** | Arcade / Climbing | Push-your-luck cliff climbing game | [`Play`](https://001rafsan.github.io/runo-chura/) · [`Repo`](https://github.com/001rafsan/runo-chura) |
+| **RUNO Halum** | Traditional Strategy | Classic tigers-and-goats strategy board | [`Play`](https://001rafsan.github.io/runo-halum/) · [`Repo`](https://github.com/001rafsan/runo-halum) |
+| **RUNO Sholo Guti** | Traditional Board | Classic sixteen-bead village board game | [`Play`](https://001rafsan.github.io/runo-sholo/) · [`Repo`](https://github.com/001rafsan/runo-sholo) |
+| **RUNO Baagdum** | Memory / Rhythm | Traditional drum memory challenge | [`Play`](https://001rafsan.github.io/runo-baagdum/) · [`Repo`](https://github.com/001rafsan/runo-baagdum) |
+| **RUNO Katakuti** | Board | 2–4 player tic-tac-toe strategy board | [`Play`](https://001rafsan.github.io/runo-katakuti/) · [`Repo`](https://github.com/001rafsan/runo-katakuti) |
+
+</details>
 
 #### 📱 Mobile Applications & NFC Systems
 
@@ -35,7 +89,6 @@ I keep public applications, standalone `SKILL.md` agent packages, and private cl
 | **Watch24 BD Admin App** | Android / Mobile Ops | Dedicated Android Admin Panel application (`APK`) built for Watch24 BD — mobile order processing, live inventory management & store operations | `Android APK` · `Private Source` |
 | **Rafsan Pay (NFC BD)** | FinTech / SoftPOS | Zero-hardware phone-to-phone NFC (`P2P` & `B2B`) payment & SoftPOS architecture tailored for Bangladesh MFS & Telco flows | [`001rafsan/rafsanpay-nfc-bd`](https://github.com/001rafsan/rafsanpay-nfc-bd) |
 | **rboard** | Mobile / Cross-Platform | Offline-first Purple Bangla (`Avro` / `Jatiyo` / `Probhat`) & English keyboard for Android & iOS, paired with automated OTA manifests | [`001rafsan/rboard`](https://github.com/001rafsan/rboard) · [`Download v1.3.0`](https://github.com/001rafsan/rboard-releases/releases/download/v1.3.0/rboard-v1.3.0.apk) |
-| **R - PenFight** | Android / 3D Game | Physics-based 3D pen-flick duel game (Three.js + Rapier + Capacitor Android) — solo vs CPU & 2-player offline pass-and-play | [`001rafsan/nib-knockout`](https://github.com/001rafsan/nib-knockout) · [`App Page`](https://001rafsan.github.io/nib-knockout/) · [`Download v1.1.0`](https://github.com/001rafsan/nib-knockout/raw/main/releases/R-PenFight-1.1.0.apk) |
 
 ---
 
